@@ -1,0 +1,18 @@
+# ===== Core App =====
+streamlit>=1.35
+
+# ===== Numerical =====
+numpy>=1.26
+pandas>=2.2
+
+# ===== Plotting =====
+matplotlib>=3.8
+
+# ===== Excel export =====
+openpyxl>=3.1
+
+# ===== PDF report (ReportLab) =====
+reportlab>=4.0
+
+# ===== Optional but recommended (image backends stability) =====
+pillow>=10.0
